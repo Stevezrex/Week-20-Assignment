@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en-NG">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123F4F">
+<title>Asopo Desk: assessor</title>
+<link rel="icon" href="/img/asopo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="root">
+<div class="entry">
+<picture class="scene">
+<source media="(max-width: 800px)" srcset="/img/asopo-desk-dawn-750.webp">
+<img src="/img/asopo-desk-dawn.webp" alt="Home office desk at dawn" width="1536" height="960">
+</picture>
+<main class="entry-card">
+<img src="/img/asopo-logo.svg" alt="Asopo Remote Services" class="logo big">
+<h1>Assessor sign in</h1>
+<form id="signin" novalidate>
+<label>Passcode<input name="passcode" type="password" autocomplete="current-password" required maxlength="200"></label>
+<p class="form-note" role="alert"></p>
+<button class="btn primary wide" type="submit">Sign in</button>
+</form>
+</main>
+</div>
+</div>
+<div id="toasts" aria-live="polite"></div>
+<noscript><p class="noscript">Asopo Desk needs JavaScript switched on.</p></noscript>
+<script type="module" src="/assessor/assessor.js"></script>
+</body>
+</html>
